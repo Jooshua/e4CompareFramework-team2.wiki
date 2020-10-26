@@ -2,4 +2,4 @@
 
 # Try Scene Builder
 
-# UI Mocks / Screenshots / UseCase
+# UI Mocks / Screenshots / UseCases
