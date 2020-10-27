@@ -16,9 +16,7 @@
 * Toolbar -> Handler
   
 
-# Try Scene Builder
+# Tried Scene Builder
 [Scene builder guide](https://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-eclipse.htm)
 
-# UI Mocks / Screenshots / UseCases
-
-# Create Milestones?
+# Created Milestones
