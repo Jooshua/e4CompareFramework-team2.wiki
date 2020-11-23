@@ -1,4 +1,5 @@
 * In Tree Drag-And-Drop restructuring
+* Tree Drop from Explorer: recursive (also directory contents)
 * Search/Filter Toolbar (OCL? Freitext?)
 * Inline Renaming
 * Wizard FX-Migration
