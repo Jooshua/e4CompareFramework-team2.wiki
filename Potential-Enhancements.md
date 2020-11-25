@@ -6,3 +6,4 @@
 * Extensible FX-Context-Menu
 * Toolbar Icons & Mnemonics (Create Folder, Create File, …)
 * Tagging (Red, Blue, Custom-Label - requires additional file for a project because not all platforms support tagging)
+* -> Tag filter
