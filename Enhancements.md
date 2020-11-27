@@ -5,7 +5,6 @@
 * Inline Renaming
 * Abstract wizard widget
   * Wizard FX-Migration
-  * Extensible FX-Context-Menu
 * Toolbar Icons & Mnemonics (Create Folder, Create File, …)
 
 ### Endgame
