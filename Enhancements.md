@@ -11,3 +11,7 @@
 * Tagging (Red, Blue, Custom-Label - requires additional file for a project because not all platforms support tagging)
   * Filter
   * API
+* Optimize:
+  * Tree selection containment problem (parent -> children)
+  * Investigagte Tree caching and only rebuild subtrees if possible
+  * Investigagte improve file synchronization
