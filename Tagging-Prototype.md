@@ -5,11 +5,16 @@
     - available_tags = [tag1, tag2, ...]
     - hashed_local_path = [tag1, tag2, ...]
     - have to be persistent and consistent (-> events?)
+    - has to be acessed from tree cell and tree builders via universial interface
 - Frontend:
   - Representation:
     - colored circles (tree cell funnnn)
     - right aligned
+    - tree items dont know tags -> lookup in cell
   - Editing:
     - Context menu -> extension -> tag list (with check (box?)), color
     - edit tags dialog:
        - CRUD tag list
+- Filter:
+  - Use Toolbar filter to filter tags (:name)
+  - tree building methods also make a lookup
