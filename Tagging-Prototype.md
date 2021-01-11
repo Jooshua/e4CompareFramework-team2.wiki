@@ -1,0 +1,15 @@
+- Problem: Tag are not stored in the file system
+- Backend:
+  - How to save the tags, tag map:
+    - two java property files, one for the available tags and one that maps file system elements to tags
+    - available_tags = [tag1, tag2, ...]
+    - hashed_local_path = [tag1, tag2, ...]
+    - have to be persistent and consistent (-> events?)
+- Frontend:
+  - Representation:
+    - colored circles (tree cell funnnn)
+    - right aligned
+  - Editing:
+    - Context menu -> extension -> tag list (with check (box?)), color
+    - edit tags dialog:
+       - CRUD tag list
