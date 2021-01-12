@@ -4,7 +4,7 @@
     - two java property files, one for the available tags and one that maps file system elements to tags
     - available_tags = [tag1, tag2, ...]
     - hashed_local_path = [tag1, tag2, ...]
-    - have to be persistent and consistent (-> events?)
+    - have to be persistent and consistent (-> events?, fallback strategy for changes on the file system while app is not running)
     - has to be acessed from tree cell and tree builders via universial interface
 - Frontend:
   - Representation:
